@@ -5,12 +5,12 @@ Sujet 1 : IDS multi-classes (trafic normal et plusieurs familles d'attaques)
 
 Analyse et classification du trafic réseau (`BENIGN`, `XSS`, `Sql Injection`, etc.) avec gestion du déséquilibre, sélection de variables, comparaison de modèles avec validation croisée et évaluation orientée sécurité.
 
-## Source des données
+# Source des données
 - Dataset : CIC-IDS2017 (échantillon)
 - Plateforme : Hugging Face (`c01dsnap/cic-ids-2017`)
-- - Fichier source utilisé : (`Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv`)
+- Fichier source utilisé : `Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv`
 
-## Contenu du dépôt
+# Contenu du dépôt
 - `PROJET.ipynb` : notebook complet (exploration, prétraitement, sélection de variables, entraînement et évaluation).
 - Rapport complet (sections 1 à 8).
 - `confusion_matrix_rf.png` : matrice de confusion.
@@ -20,14 +20,17 @@ Analyse et classification du trafic réseau (`BENIGN`, `XSS`, `Sql Injection`, e
 - `feature_selection_impact.csv` : impact de la sélection de variables.
 - `models_comparison.csv` : comparaison des modèles évalués.
 
-## Résumé des indicateurs clés
+# Résumé des indicateurs clés
 - Modèle mis en avant : `HistGradientBoosting`
 - Temps d'inférence / exécution : `181.24 ms`
 - FPR : `0.0182`
 - PR-AUC : `0.7898`
 
-## Auteurs
-- Yousra Bousbaine/Dellouche Branis
+# Auteurs
+- Bousbaine Yousra (Université Abderrahmane Mira de Béjaïa — Master 1 ASR)
+- Branis Dellouche (Université Abderrahmane Mira de Béjaïa — Master 1 ASR)
 
-## Références et sources externes
-- CIC-IDS2017 (Canadian Institute for Cybersecurity), échantillon récupéré via Hugging Face : `c01dsnap/cic-ids-2017`.
+# Références
+- Sharafaldin, I., Lashkari, A. H., & Ghorbani, A. A. (2018). Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization (CIC-IDS2017).
+- Hugging Face Dataset : `c01dsnap/cic-ids-2017` (`Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv`).
+- Documentation scikit-learn (`HistGradientBoostingClassifier`, validation croisée, métriques de classification).
