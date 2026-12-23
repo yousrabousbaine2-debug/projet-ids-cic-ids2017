@@ -8,6 +8,7 @@ Analyse et classification du trafic réseau (`BENIGN`, `XSS`, `Sql Injection`, e
 ## Source des données
 - Dataset : CIC-IDS2017 (échantillon)
 - Plateforme : Hugging Face (`c01dsnap/cic-ids-2017`)
+- - Fichier source utilisé : (`Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv`)
 
 ## Contenu du dépôt
 - `PROJET.ipynb` : notebook complet (exploration, prétraitement, sélection de variables, entraînement et évaluation).
