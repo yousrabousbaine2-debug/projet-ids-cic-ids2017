@@ -1,0 +1,3 @@
+Config,Accuracy,Macro_F1
+All_78_features,0.932,0.7606
+Top_25_RF_features,0.929,0.7508

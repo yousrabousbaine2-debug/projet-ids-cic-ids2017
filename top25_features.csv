@@ -1,0 +1,26 @@
+feature
+Init_Win_bytes_backward
+Fwd IAT Min
+Flow Packets/s
+Flow IAT Mean
+Fwd Packets/s
+Flow Duration
+Flow IAT Max
+Fwd IAT Total
+Bwd Packets/s
+Flow IAT Std
+Fwd IAT Mean
+Flow IAT Min
+Fwd IAT Max
+Init_Win_bytes_forward
+Fwd IAT Std
+Destination Port
+Flow Bytes/s
+Average Packet Size
+Min Packet Length
+Fwd Packet Length Max
+Fwd Packet Length Min
+Fwd Packet Length Mean
+Max Packet Length
+Bwd Packet Length Min
+Total Length of Fwd Packets

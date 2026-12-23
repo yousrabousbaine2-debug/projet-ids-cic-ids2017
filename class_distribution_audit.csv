@@ -1,0 +1,5 @@
+Label,train_pct,test_pct,test_count
+BENIGN,78.88,78.86,1600
+Web Attack � Brute Force,14.49,14.49,294
+Web Attack � XSS,6.42,6.46,131
+Web Attack � Sql Injection,0.21,0.2,4

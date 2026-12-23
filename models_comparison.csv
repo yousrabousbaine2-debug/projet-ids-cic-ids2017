@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1
+RandomForest,0.9319862,0.760636212
+ExtraTrees,0.929521932,0.703467741
+HistGradientBoosting,0.93740759,0.728620424
